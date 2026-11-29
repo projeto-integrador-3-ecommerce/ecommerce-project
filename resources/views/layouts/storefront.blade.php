@@ -121,7 +121,7 @@
                         <span class="hidden text-left text-xs font-bold sm:block">Pedidos e Conta<span class="block text-[11px] font-normal text-muted">{{ auth()->user()->name }}</span></span>
                         <svg class="hidden size-4 sm:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
                     </summary>
-                    <nav aria-label="Menu da conta" class="absolute top-full right-0 z-40 mt-2 w-72 rounded-3xl border border-aqua bg-navy p-3 text-white shadow-2xl">
+                    <nav aria-label="Menu da conta" class="absolute top-full right-0 z-40 mt-2 w-72 rounded-3xl border border-aqua bg-white p-3 text-black shadow-2xl">
                         <a href="{{ route('profile.edit') }}" class="flex min-h-11 items-center rounded-full px-4 text-sm transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue">Meu perfil</a>
                         <a href="{{ route('orders.index') }}" class="flex min-h-11 items-center rounded-full px-4 text-sm transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue">{{ auth()->user()->is_admin ? 'Pedidos da loja' : 'Meus pedidos' }}</a>
                         <a href="{{ route('addresses.index') }}" class="flex min-h-11 items-center rounded-full px-4 text-sm transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue">Meus endereços</a>
